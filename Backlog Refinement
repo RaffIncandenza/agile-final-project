@@ -1,5 +1,5 @@
 Here's the refined prioritization of our backlog after the **Backlog Refinement Meeting**.
-It was decided that the *technical debt* would be addressed first while maintaining logical feature flow (numbers correspond to the original list as presented by the *instructions documentation*):
+It was decided that the *technical debt* would be addressed first while maintaining logical feature flow (numbers between parenthesis correspond to the original list as presented by the *instructions documentation*):
 
 ### **Prioritized Backlog**
 **1. (9) Must be hosted in the cloud**  
