@@ -1,2 +1,2 @@
-# lab-agile-planning
-This repository contains the lab activities for the course Agile Planning.
+# agile-final-project
+This repository contains the lab activities for the course **Agile Planning**. This GitHub repository served as a practical Scrum implementation lab where I created and managed user stories, maintained a Kanban board with sprint backlog workflow (Backlog → In Progress → Review → Done), and tracked progress using burndown charts and milestones. The project demonstrated core Scrum practices including story point estimation, sprint planning, and daily execution workflows using GitHub Projects and ZenHub integration. Through this hands-on experience, I simulated a real development team environment by moving stories through the board, creating pull requests linked to issues, and managing sprint closeout activities.
