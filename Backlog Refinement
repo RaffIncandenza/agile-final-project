@@ -1,41 +1,43 @@
 Here's the refined prioritization of our backlog after the **Backlog Refinement Meeting**.
 It was decided that the *technical debt* would be addressed first while maintaining logical feature flow (numbers between parenthesis correspond to the original list as presented by the *instructions documentation*):
 
-### **Prioritized Backlog**
-**1. (9) Must be hosted in the cloud**  
-*Why first?* Unblocks all cloud-dependent features and improves scalability. Technical debt that becomes harder to fix later.
+## Prioritized Backlog
+1. **(9) Must be hosted in the cloud.**  
+   *Why:* Foundational infrastructure required for all other features.
 
-**2. (10) Must have automation to deploy new changes**  
-*Why?* Ensures reliable deployments post-cloud migration. Dependent on cloud infrastructure.
+2. **(10) Must have automation to deploy new changes to the cloud.**  
+   *Why:* Ensures reliable and consistent deployments.
 
-**3. (1) Create a product in the catalog**  
-*Why?* Foundational CRUD operation. No products = no catalog.
+3. **(1) Need the ability to create a product in the catalog.**  
+   *Why:* Core functionality needed before any other product operations.
 
-**4. (2) Retrieve a product from the catalog**  
-*Why?* Essential for users to view product details. Depends on products existing (Create).
+4. **(2) Need the ability to retrieve a product from the catalog.**  
+   *Why:* Essential for viewing product details.
 
-**5. (7) List all products in the catalog** *(Promoted from Icebox)*  
-*Why?* More urgent than filtering (users need browsing before advanced search).
+5. **(5) Need the ability to Like a product in the catalog.**  
+   *Why:* Early user engagement feature.
 
-**6. (8) Query a subset of products** *(Promoted from Icebox)*  
-*Why?* Adds value to listing but depends on listing infrastructure.
+6. **(6) Need the ability to Dislike a product in the catalog.**  
+   *Why:* Completes the user feedback mechanism.
 
-**7. (5) Like a product**  
-*Why?* Engagement feature. Depends on Retrieve/List.
+7. **(3) Need the ability to update a product in the catalog.**  
+   *Why:* Important but less frequent than create/retrieve.
 
-**8. (6) Dislike a product**  
-*Why?* Lower priority than Like (fewer use cases). Requires Like infrastructure.
+8. **(4) Need the ability to delete a product in the catalog.**  
+   *Why:* Required for catalog management but higher risk.
 
 ### **Moved to Icebox**  
-- **(3) Update a product**: Rarely used initially (can be manual workaround).  
-- **(4) Delete a product**: Risky early on; soft-delete might need design.  
+- **(7) Need the ability to list all products in the catalog.**
+- **(8) Need the ability to query a subset of products in the catalog.**
 
-### **Rationale**  
-1. **Technical Debt First** (9-10): Cloud + automation prevent future bottlenecks.  
-2. **Core Catalog Flow**: Create → Retrieve → List → Query (1-2-7-8).  
-3. **Social Features Last** (5-6): Business value but non-critical.  
-4. **Icebox**: Update/Delete can wait until usage patterns emerge.  
+### Rationale
+1. **Infrastructure First (9-10)**: Cloud hosting and deployment automation enable all other features.
+2. **Core Product Operations (1-2)**: Create/Retrieve establish basic catalog functionality.
+3. **User Feedback (5-6)**: Like/Dislike features for early engagement metrics.
+4. **Maintenance Operations (3-4)**: Update/Delete complete CRUD but carry higher risk.
+5. **Deferred Features (7-8)**: Listing/querying postponed as enhancement features (listed in the Icebox pipeline).
 
-### **Suggested Adjustments**  
-- If **speed-to-market** is critical: Swap 7/8 with 5/6 (delay filtering for engagement).  
-- If **analytics** are key: Move 5/6 higher to gather user feedback faster.
+### Suggested Adjustments
+- If **rapid iteration** is needed: Move (5-6) ahead of (3-4).
+- If **data integrity** is critical: Add soft-delete to (4).
+- If **admin tools** are priority: Move (3) ahead of (5).
